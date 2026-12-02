@@ -9,7 +9,7 @@
 - nicobailon/pi-subagents: [feat(tui): fold async widget with a header click](https://github.com/nicobailon/pi-subagents/pull/2235) · 2026-09-14
 - chem/pi-claude-code-provider: [fix: validate Apple Silicon and account-selected model defaults](https://github.com/chem/pi-claude-code-provider/pull/2) · 2026-09-05
 - nicknisi/pi-extensions: [fix(recap): support extension-registered providers](https://github.com/nicknisi/pi-extensions/pull/120) · 2026-09-04
-- vectorize-io/hindsight: [fix(coding-agents): find Claude sessions for underscore paths](https://github.com/vectorize-io/hindsight/pull/3732) · 2026-08-24
+- hindsightai/hindsight: [fix(coding-agents): find Claude sessions for underscore paths](https://github.com/hindsightai/hindsight/pull/3732) · 2026-08-24
 - stablyai/orca: [fix(menu): restore paste in macOS native dialogs](https://github.com/stablyai/orca/pull/12645) · 2026-08-06
 - manaflow-ai/cmux: [Fix copy-mode vim keys swallowed under non-ASCII input sources (Korean, Japanese Kana, Zhuyin)](https://github.com/manaflow-ai/cmux/pull/5292) · 2026-06-03
 <!-- merged:end -->
